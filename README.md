@@ -202,8 +202,8 @@ The scripts in `scripts/experiments/` are the ones we ran, with server paths rep
 | Paper | What | Scripts |
 |---|---|---|
 | Table 1, PinPatch | frozen configurations, test once | `scripts/reproduce/main_ours.sh` |
-| Table 1, classic baselines | ReAct, StateAct, Reflexion, ADaPT, ExpeL | `experiments/run_baselines.sh PORT test 0 react stateact reflexion adapt expel`; WebShop: `experiments/ws_react_test.sh`; ExpeL with the final prompt placement: `experiments/r3_rerun.sh` |
-| Table 1, 2025–26 baselines | ACE, DC, ReflAct; RPMS; AgentSpec + SkillRL; MetaAct-synth; OntoGuard | `experiments/ma_launch1.sh`; `ma_rpms.sh ENV N PORT`; `ma_as_sk.sh` and `as_fix.sh` (published rule sets); `ma_eval.sh` + `ma_synth_test.sh` (+ `ma_rerun.sh`, `ma_sci_fill.sh`); `og_demos*.sh`, `og_kb.sh`, `r3_rerun.sh` |
+| Table 1, shared-harness baselines | ReAct, StateAct, Reflexion, ADaPT, ExpeL | `experiments/run_baselines.sh PORT test 0 react stateact reflexion adapt expel`; WebShop: `experiments/ws_react_test.sh`; ExpeL with the final prompt placement: `experiments/r3_rerun.sh` |
+| Table 1, baselines from released code | ACE, DC, ReflAct; RPMS; AgentSpec + SkillRL; MetaAct-synth; OntoGuard | `experiments/ma_launch1.sh`; `ma_rpms.sh ENV N PORT`; `ma_as_sk.sh` and `as_fix.sh` (published rule sets); `ma_eval.sh` + `ma_synth_test.sh` (+ `ma_rerun.sh`, `ma_sci_fill.sh`); `og_demos*.sh`, `og_kb.sh`, `r3_rerun.sh` |
 | Table 1, SFT | LoRA on de-duplicated AgentTraj-L, then ReAct with its training prompt | `code/eval/sft.py prep`, `sft.py train`, then `experiments/p03_eval.sh` |
 | Table 1, few-shot / demo ReAct | ReAct with retrieved TRAIN demonstrations | `run_eval.py --method react_fewshot` / `react_demo`; `experiments/r1_run.sh` |
 | Cost table | LLM calls and tokens per episode | `code/eval/compare_all.py`, `r5_cost.py` (read `runs/*/episodes.jsonl`) |
@@ -241,7 +241,7 @@ The scripts in `scripts/experiments/` are the ones we ran, with server paths rep
 
 ## 🙏 Acknowledgements
 
-PinPatch builds on [AgentGym](https://github.com/WooooDyy/AgentGym) and its versions of [ALFWorld](https://github.com/alfworld/alfworld), [ScienceWorld](https://github.com/allenai/ScienceWorld), [WebShop](https://github.com/princeton-nlp/WebShop) and TextCraft (from [ADaPT](https://github.com/archiki/ADaPT)). The 2025–26 baselines run through the [MetaAct](https://github.com/BaiCubed/MetaAct) code release.
+PinPatch builds on [AgentGym](https://github.com/WooooDyy/AgentGym) and its versions of [ALFWorld](https://github.com/alfworld/alfworld), [ScienceWorld](https://github.com/allenai/ScienceWorld), [WebShop](https://github.com/princeton-nlp/WebShop) and TextCraft (from [ADaPT](https://github.com/archiki/ADaPT)). The baselines with released code run through the [MetaAct](https://github.com/BaiCubed/MetaAct) code release.
 
 ## ⚖️ License
 
