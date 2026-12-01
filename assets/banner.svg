@@ -32,8 +32,8 @@
 
   <!-- wordmark -->
   <text x="222" y="132" font-size="78" font-weight="800" fill="#1F1F1D" letter-spacing="-1">Pin<tspan fill="#6C63D9">Patch</tspan></text>
-  <text x="226" y="180" font-size="25" font-weight="600" fill="#3B3A36">Learning from Failure without Self-Diagnosis</text>
-  <text x="226" y="216" font-size="21" font-weight="500" fill="#6B6A66">Self-evolving procedures for small LLM agents</text>
+  <text x="226" y="180" font-size="25" font-weight="600" fill="#3B3A36">Self-Evolving Agent Procedures</text>
+  <text x="226" y="216" font-size="21" font-weight="500" fill="#6B6A66">that learn from failure without self-diagnosis</text>
 
   <!-- animated mini-story -->
   <g transform="translate(846,78) scale(0.86)">

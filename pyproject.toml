@@ -1,7 +1,7 @@
 [project]
 name = "pinpatch"
 version = "0.1.0"
-description = "Learning from Failure without Self-Diagnosis: Self-Evolving Procedures for LLM Agents"
+description = "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.10"

@@ -2,7 +2,7 @@
 
 <img src="assets/banner.svg" alt="PinPatch: learning from failure without self-diagnosis" width="100%">
 
-<h3>Learning from Failure without Self-Diagnosis:<br>Self-Evolving Procedures for LLM Agents</h3>
+<h3>Self-Evolving Agent Procedures that<br>Learn from Failure without Self-Diagnosis</h3>
 
 <p>
 <a href="#"><img alt="Paper" src="https://img.shields.io/badge/arXiv-coming_soon-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white"></a>
@@ -232,7 +232,7 @@ The scripts in `scripts/experiments/` are the ones we ran, with server paths rep
 
 ```bibtex
 @article{pinpatch2026,
-  title   = {Learning from Failure without Self-Diagnosis: Self-Evolving Procedures for LLM Agents},
+  title   = {{PinPatch}: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis},
   author  = {Authors to be added},
   journal = {arXiv preprint},
   year    = {2026}
