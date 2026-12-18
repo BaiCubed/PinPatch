@@ -5,7 +5,7 @@
 <h3>Self-Evolving Agent Procedures that<br>Learn from Failure without Self-Diagnosis</h3>
 
 <p>
-<a href="#"><img alt="Paper" src="https://img.shields.io/badge/arXiv-coming_soon-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white"></a>
+<a href="https://arxiv.org/abs/2612.25716"><img alt="Paper" src="https://img.shields.io/badge/arXiv-2612.25716-b31b1b?style=for-the-badge&logo=arxiv&logoColor=white"></a>
 <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-6C63D9?style=for-the-badge"></a>
 <img alt="Python" src="https://img.shields.io/badge/Python-3.10%20%7C%203.11-4A6FA5?style=for-the-badge&logo=python&logoColor=white">
 <img alt="AgentGym" src="https://img.shields.io/badge/AgentGym-4_environments-2A9D8F?style=for-the-badge">
@@ -231,11 +231,12 @@ The scripts in `scripts/experiments/` are the ones we ran, with server paths rep
 ## 📝 Citation
 
 ```bibtex
-@article{pinpatch2026,
+@article{zhao2026pinpatch,
   title   = {{PinPatch}: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis},
-  author  = {Authors to be added},
-  journal = {arXiv preprint},
-  year    = {2026}
+  author  = {Zhao, Jiaxing and Wang, Hanwen and Zha, Qian and Lei, Yuzhen and Liu, Shuangxue and Xie, Hongbin and Liu, Shaoteng and Song, Xuan},
+  journal = {arXiv preprint arXiv:2612.25716},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.25716}
 }
 ```
 
